@@ -1,11 +1,68 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="ca">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hotels - Cronos City Guide</title>
+  <!-- El CSS esta en la raiz del repo, por eso no lleva carpeta -->
+  <link rel="stylesheet" href="estils_globals.css">
 </head>
 <body>
-    
+  <!-- Menu principal (tiene que ser igual en todas las paginas) -->
+  <header class="menu-principal">
+    <a class="logo" href="index.html">Cronos City Guide</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="hotels.html" class="actiu">Hotels</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="monuments.html">Monuments</a></li>
+        <li><a href="mapa_transport.html">Com arribar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>On dormir</h1>
+    <p>Opcions orientatives per allotjar-te durant el Cronos Festival. Reserva amb temps, les places s'acaben rapid.</p>
+
+    <!-- Tabla de alojamientos (datos de ejemplo). El div permite scroll horizontal en movil -->
+    <section>
+      <h2>Comparativa d'allotjaments</h2>
+      <div class="taula-scroll">
+        <table>
+          <caption>Tipus d'allotjament i preus aproximats</caption>
+          <thead>
+            <tr>
+              <th>Tipus</th>
+              <th>Zona</th>
+              <th>Preu per nit</th>
+              <th>Distancia al recinte</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Hotel</td><td>Centre</td><td>90-140 &euro;</td><td>15 min en bus</td></tr>
+            <tr><td>Alberg</td><td>Prop de l'estacio</td><td>25-40 &euro;</td><td>20 min en bus</td></tr>
+            <tr><td>Apartament</td><td>Barri vell</td><td>70-110 &euro;</td><td>10 min a peu</td></tr>
+            <tr><td>Camping</td><td>Afores</td><td>15-30 &euro;</td><td>30 min en bus</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Consells per reservar</h2>
+      <ul>
+        <li>Reserva amb cancel·lació gratuïta si pots.</li>
+        <li>Mira que hi hagi parada de bus del festival a prop.</li>
+        <li>Si vas en grup, els apartaments solen sortir més barats.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Peu de pagina -->
+  <footer>
+    <p>Cronos City Guide &copy; 2026 - Projecte de classe, Jesuïtes Bellvitge</p>
+  </footer>
 </body>
 </html>
